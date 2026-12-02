@@ -245,7 +245,7 @@ This project was developed collaboratively as part of Break Through Tech AI Stud
 
 **Lincoln Chitswa** — [Contribution]
 
-**Christian Germain** — Data Cleaning, Preprocessing, and Model Evaluation | Prepared the OPTN kidney transplant waitlist dataset by checking for missing values and removing identifiers and fields with substantial missingness during exploratory cleaning. Built a scikit-learn pipeline that filled missing numerical values with the median, filled missing categorical values with the most frequent category, one-hot encoded categorical features, and standardized numerical features. Fitted preprocessing on the training data to prevent data leakage. Evaluated k-nearest neighbors, decision trees, random forests, and logistic regression against a majority-class baseline. Tuned the models using stratified cross-validation and compared their performance on a held-out test set using balanced accuracy, macro F1, and normalized confusion matrices.
+**Christian Germain** — Data Cleaning, Preprocessing, and Model Evaluation | Prepared OPTN kidney transplant waitlist data by removing identifiers and fields with substantial missingness, imputing missing values, one-hot encoding categorical features, and standardizing numerical features. Evaluated k-nearest neighbors, decision trees, random forests, and logistic regression against a majority-class baseline. Tuned the models using stratified cross-validation and compared their performance on a held-out test set using balanced accuracy and macro F1.
 
 
 Other team members' individual contributions should also be documented based on their actual work.
